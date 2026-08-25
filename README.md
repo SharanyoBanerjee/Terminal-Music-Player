@@ -35,4 +35,4 @@ A terminal-based music player built with Node.js.
 ## Run
 
 ```bash
-npm start
+npm start# Terminal-Music-Player
